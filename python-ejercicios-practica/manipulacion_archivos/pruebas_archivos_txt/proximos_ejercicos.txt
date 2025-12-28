@@ -1,0 +1,14 @@
+¿Qué pequeños proyectos te servirían ahora?
+
+Dado tu nivel, te sugeriría proyectos un poco más avanzados, como:
+	1.	Gestor de tareas con usuarios múltiples:
+	•	Similar a lo que ya hiciste, pero con persistencia avanzada y diferentes niveles de acceso (usuarios regulares vs. administradores).
+	2.	Simulador de biblioteca pública:
+	•	Usar clases para representar libros, usuarios y la biblioteca.
+	•	Permitir préstamos, devoluciones, reportes de libros disponibles y guardarlo todo en JSON.
+	3.	Juego basado en texto:
+	•	Crear un juego interactivo por consola (como un RPG básico).
+	•	Implementar personajes con atributos (salud, fuerza) y mecánicas como combates.
+	4.	Sistema de facturación simple:
+	•	Crear una tienda donde el usuario pueda comprar productos y generar un recibo.
+	•	Guardar la información de ventas en un archivo.

@@ -1,0 +1,14 @@
+{
+    "estudiar": [
+        {
+            "titulo": "python",
+            "estado": "completada"
+        }
+    ],
+    "comer": [
+        {
+            "titulo": "pizza",
+            "estado": "pendiente"
+        }
+    ]
+}

@@ -1,0 +1,5 @@
+El código es poesía cuando funciona y un rompecabezas cuando no.
+Programar es convertir el café en código.
+Los errores no son fallos, son pasos hacia el aprendizaje
+Piensa como un usuario, pero codifica como un desarrollador.
+Un buen código es como un chiste: no necesita explicación. 

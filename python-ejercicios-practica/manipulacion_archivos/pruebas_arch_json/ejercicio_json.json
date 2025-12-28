@@ -1,0 +1,18 @@
+{
+    "el padrino": {
+        "precio": 1.2,
+        "cantidad": 20
+    },
+    "platero y yo": {
+        "precio": 1.5,
+        "cantidad": 10
+    },
+    "naranja letal": {
+        "precio": 3.0,
+        "cantidad": 30
+    },
+    "1984": {
+        "precio": 10.0,
+        "cantidad": 100
+    }
+}

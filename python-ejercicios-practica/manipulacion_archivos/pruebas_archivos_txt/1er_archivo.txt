@@ -1,0 +1,13 @@
+•	Cuando usas una variable para almacenar el nombre del archivo,
+                        como en nombre_archivo = "mi_archivo.txt", esa variable actúa como referencia para crear,
+                        leer o escribir en el archivo.
+                    •	Al llamar a open(nombre_archivo, "w"),
+                         Python usará el valor de nombre_archivo ("mi_archivo.txt") para crear el archivo.
+                    2.	Búsqueda y Modificación del Archivo:
+                    •	Siempre que quieras abrir, leer o modificar ese archivo,
+                        simplemente usas la misma variable. Python buscará el archivo usando
+                        el nombre que contiene la variable.
+                    •	Si en algún momento deseas cambiar el nombre del archivo,
+                        solo necesitas cambiar el valor de la variable nombre_archivo,
+                        y tu código se actualizará automáticamente para trabajar con el nuevo archivo.
+ Esto es un texto nuevo que añado al archivo

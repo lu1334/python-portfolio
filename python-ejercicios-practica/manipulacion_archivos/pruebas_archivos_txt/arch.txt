@@ -1,0 +1,5 @@
+Ana, Sí
+Pedro, No
+María, Sí
+Luis, Sí
+Carlos, No

@@ -1,0 +1,17 @@
+[
+    {
+        "producto": "limon",
+        "cantidad": 10,
+        "precio": 4.0
+    },
+    {
+        "producto": "manzana",
+        "cantidad": 15,
+        "precio": 9.0
+    },
+    {
+        "producto": "platano",
+        "cantidad": 18,
+        "precio": 3.0
+    }
+]

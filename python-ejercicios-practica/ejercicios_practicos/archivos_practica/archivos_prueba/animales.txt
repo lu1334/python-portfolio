@@ -1,0 +1,4 @@
+camello
+girafa
+elefante
+mono

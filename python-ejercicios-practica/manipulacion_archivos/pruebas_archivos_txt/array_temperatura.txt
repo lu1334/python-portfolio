@@ -1,0 +1,23 @@
+ Ejercicio: Análisis de Temperaturas Diarias
+
+Imagina que tienes un sensor que registra las temperaturas diarias de una ciudad durante una semana. Necesitas analizar estos datos para extraer cierta información.
+
+Instrucciones
+
+	1.	Crear el array de temperaturas:
+	•	Crea un array de temperaturas con los datos de una semana, en grados Celsius.
+      Por ejemplo: [18.5, 21.2, 19.8, 23.4, 20.1, 22.0, 17.6].
+	2.	Realizar las siguientes operaciones:
+	•	Calcular la temperatura media: Suma todas las temperaturas y divide por el número de días.
+	•	Encontrar la temperatura máxima y mínima: Determina los valores máximo y mínimo en el array.
+	•	Identificar los días cálidos y fríos:
+	•	Un día se considera cálido si la temperatura es mayor a la media.
+	•	Un día se considera frío si la temperatura es menor o igual a la media.
+	•	Crea un nuevo array con las temperaturas de los días cálidos.
+	•	Crea otro array con las temperaturas de los días fríos.
+	•	Contar cuántos días fueron cálidos y cuántos fríos.
+	3.	Mostrar los resultados:
+	•	Imprime la temperatura media.
+	•	Imprime la temperatura máxima y mínima.
+	•	Muestra el array de días cálidos y el array de días fríos, 
+    junto con la cantidad de días en cada categoría. 

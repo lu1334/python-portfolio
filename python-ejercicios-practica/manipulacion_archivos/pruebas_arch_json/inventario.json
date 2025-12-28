@@ -1,0 +1,15 @@
+{
+    "nombre": {
+        "edad": 42,
+        "sexo": "femenino",
+        "pais": "cuba"
+    },
+    "edad": 34,
+    "sexo": "femenino",
+    "pais": "espa\u00f1a",
+    "sandy": {
+        "edad": 42,
+        "sexo": "femenino",
+        "pais": "espa\u00f1a"
+    }
+}

@@ -1,0 +1,196 @@
+"""Bloque	Tiempo	Actividad
+1. Repaso	1 hora	Reforzar conceptos básicos ya aprendidos (bucles, listas, POO, recursividad).
+2. Aprendizaje	2 horas	Estudiar nuevos temas (como SOLID o el tema actual del curso).
+3. Práctica y proyectos	1-2 horas	Resolver ejercicios prácticos y trabajar en proyectos pequeños.
+
+
+Plan semanal detallado
+
+Lunes a Viernes: Estudio progresivo
+
+	1.	1 hora: Repasa conceptos clave de Python.
+	•	Ejercicios básicos (bucles, listas, POO).
+	2.	2 horas: Aprende nuevos temas del curso.
+	•	Ejemplo: Introducción a SOLID, patrones de diseño.
+	3.	1-2 horas: Aplica lo aprendido.
+	•	Resuelve ejercicios y trabaja en proyectos pequeños.
+
+Sábado: Día de Proyectos
+
+	•	Duración: 4-6 horas.
+	•	Dedica el día a trabajar en un proyecto completo que combine lo aprendido en la semana.
+	•	Ejemplo:
+	•	Crear una aplicación de tareas pendientes usando POO y principios SOLID.
+	•	Diseñar un sistema de inventario con manejo de archivos.
+
+Domingo: Reflexión y ajuste
+
+	•	Duración: 2-3 horas.
+	•	Revisa el proyecto del sábado y corrige errores.
+	•	Reflexiona sobre lo que aprendiste durante la semana y planea el enfoque de la próxima semana.
+
+Cómo adaptar el plan a nuevos temas
+
+	1.	Repaso:
+	•	Siempre reserva tiempo para reforzar conceptos pasados (como POO, recursividad).
+	2.	Aprendizaje:
+	•	Enfócate en el tema actual del curso (SOLID, bases de datos, APIs, etc.).
+	3.	Práctica:
+	•	Integra los temas nuevos con los anteriores en ejercicios y proyectos.
+
+Ejemplo de Semana 1: Con SOLID
+
+Lunes: Repaso de fundamentos básicos
+
+	•	Repasa bucles, listas, diccionarios.
+	•	Haz ejercicios como encontrar números primos o sumar elementos de una lista.
+
+Martes: Manejo de estructuras de datos
+
+	•	Practica listas, diccionarios, y operaciones básicas.
+	•	Ejercicios: Ordenar una lista, contar palabras en un texto.
+
+Miércoles: Manejo de archivos y POO
+
+	•	Lee y escribe en archivos.
+	•	Ejercicio: Crear una clase Coche con métodos (arrancar, detener).
+
+Jueves: Introducción a SOLID
+
+	•	Aprende el principio de Responsabilidad Única (S).
+	•	Ejemplo: Crea clases con una única función específica.
+
+Viernes: Practica conceptos combinados
+
+	•	Mini-proyecto: Un sistema de inventario que guarde datos en un archivo JSON.
+
+Sábado: Proyecto completo
+
+	•	Sistema básico de gestión de usuarios:
+	•	Crear, editar, y eliminar usuarios.
+	•	Guardar datos en un archivo JSON.
+
+Domingo: Reflexión
+
+	•	Revisa y corrige el proyecto del sábado.
+	•	Planifica la siguiente semana.
+
+    
+    Lunes: Repaso de Fundamentos
+
+	•	Repaso (1 hora):
+	•	Repasa condicionales y bucles (for, while).
+	•	Haz ejercicios como:
+	•	Crear un programa que imprima números pares entre 1 y 50.
+	•	Usar un bucle para calcular la suma de una lista de números.
+	•	Aprendizaje (2 horas):
+	•	Introducción a SOLID, empezando con el principio S (Responsabilidad Única):
+	•	Aprende qué significa “cada clase debe tener una única responsabilidad”.
+	•	Crea un ejemplo simple con dos clases:
+    
+    	•	Práctica (1-2 horas):
+	•	Crea un programa que gestione productos de una tienda:
+	•	Clase Producto (nombre, precio).
+	•	Clase Inventario (agregar, listar productos).
+    
+    Martes: Listas, Diccionarios y Refuerzo
+
+	•	Repaso (1 hora):
+	•	Practica con listas y diccionarios:
+	•	Ordena una lista de números.
+	•	Cuenta la frecuencia de palabras en un texto usando un diccionario.
+	•	Aprendizaje (2 horas):
+	•	Continuación del principio S de SOLID:
+	•	Aprende a detectar cuándo una clase tiene más responsabilidades de las necesarias.
+	•	Refactoriza el ejercicio del lunes.
+	•	Práctica (1-2 horas):
+	•	Escribe un programa que lea datos de un archivo de texto y los procese en un diccionario:
+	•	Ejemplo: Contar cuántas veces aparece cada palabra.
+
+    Miércoles: POO y Principio de Responsabilidad Única (S de SOLID)
+
+	•	Repaso (1 hora):
+	•	Practica creando clases y objetos.
+	•	Ejemplo:
+	•	Crea una clase Persona con atributos como nombre y edad.
+	•	Agrega métodos como saludar y cumplir_años.
+	•	Aprendizaje (2 horas):
+	•	Avanza en el principio de Responsabilidad Única con un proyecto pequeño:
+	•	Divide responsabilidades en clases diferentes:
+    
+    	•	Práctica (1-2 horas):
+	•	Diseña un sistema simple que administre estudiantes:
+	•	Clase Estudiante (nombre, calificaciones).
+	•	Clase GestorDeEstudiantes para añadir estudiantes y calcular promedios.
+    
+    
+Jueves: Introducción a otros principios SOLID (O - Abierto/Cerrado)
+
+	•	Repaso (1 hora):
+	•	Repasa manejo de archivos (open, read, write).
+	•	Ejercicio:
+	•	Escribe un programa que lea un archivo de texto y lo copie en otro archivo.
+	•	Aprendizaje (2 horas):
+	•	Aprende el principio O (Abierto/Cerrado):
+	•	“Las clases deben estar abiertas a la extensión, pero cerradas a la modificación.”
+	•	Crea un ejemplo:
+	•	Clase Forma (abstracta).
+	•	Subclases Circulo y Cuadrado, cada una con su propio método para calcular área.
+
+    •	Práctica (1-2 horas):
+	•	Implementa un programa con varias formas geométricas (círculos, cuadrados) y calcula el área total.
+    
+    
+    Viernes: Integra conceptos pasados y SOLID
+
+	•	Repaso (1 hora):
+	•	Repasa recursión:
+	•	Escribe un programa que calcule el factorial de un número usando recursión.
+	•	Haz un programa que sume los dígitos de un número con recursión.
+	•	Aprendizaje (2 horas):
+	•	Introduce el tercer principio de SOLID: L (Sustitución de Liskov):
+	•	Aprende a usar clases hijas de forma que siempre puedan reemplazar a la clase padre sin problemas.
+
+    	•	Práctica (1-2 horas):
+	•	Crea un programa con diferentes tipos de animales (Perro, Gato, etc.) 
+    que use el principio de Liskov para manejar polimorfismo.
+    
+    Sábado: Proyecto del Día
+
+	•	Duración: 4-6 horas.
+	•	Proyecto sugerido: Sistema de gestión de biblioteca.
+	•	Usa POO y principios SOLID para diseñar:
+	1.	Clase Libro (título, autor, estado).
+	2.	Clase Usuario (nombre, libros prestados).
+	3.	Clase GestorBiblioteca para:
+	•	Añadir libros.
+	•	Registrar préstamos.
+	•	Devolver libros.
+
+    Domingo: Reflexión y Revisión
+
+	•	Duración: 2-3 horas.
+
+	1.	Revisa el proyecto del sábado:
+	•	Corrige errores o mejora la estructura del código.
+	•	Asegúrate de estar aplicando principios SOLID correctamente.
+	2.	Reflexiona sobre la semana:
+	•	¿Qué conceptos sientes que dominaste?
+	•	¿Qué temas necesitas reforzar?
+	3.	Planifica la próxima semana:
+	•	Ajusta los días según los temas que necesites consolidar.
+    
+    
+    1.	Lunes: Repaso de bucles y listas. Introducción al principio S de SOLID.
+
+	2.	Martes: Trabajo con estructuras de datos y refactorización en SOLID.
+
+	3.	Miércoles: POO y aplicación práctica del principio de Responsabilidad Única.
+
+	4.	Jueves: Manejo de archivos y principio O (Abierto/Cerrado) de SOLID.
+
+	5.	Viernes: Polimorfismo y principio L (Sustitución de Liskov).
+
+	6.	Sábado: Proyecto completo integrando lo aprendido.
+    
+	7.	Domingo: Reflexión, revisión y planificación."""

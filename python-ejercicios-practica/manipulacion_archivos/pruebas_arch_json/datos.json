@@ -1,0 +1,26 @@
+[
+    {
+        "nombre": "yude",
+        "edad": 25,
+        "ciudad": "Madrid",
+        "estudiante": true,
+        "cursos": [
+            "Python",
+            "JavaScript",
+            "SQL"
+        ],
+        "idiomas": "ingles"
+    },
+    {
+        "nombre": "Sandy",
+        "edad": 42,
+        "curso": "Tercero",
+        "idiomas": "ingles"
+    },
+    {
+        "nombre": "Sandy",
+        "edad": 42,
+        "curso": "Tercero",
+        "idiomas": "ingles"
+    }
+]

@@ -1,0 +1,14 @@
+[
+    {
+        "descripcion": "fumar",
+        "estado": "pendiente"
+    },
+    {
+        "descripcion": "correr",
+        "estado": "pendiente"
+    },
+    {
+        "descripcion": "correr",
+        "estado": "completado"
+    }
+]

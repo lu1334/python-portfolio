@@ -1,0 +1,3 @@
+Hola, Sandy.
+Esto es un archivo de prueba.
+Espero que aprendas gestión de archivos.

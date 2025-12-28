@@ -1,0 +1,16 @@
+{
+    "estudio": [
+        {
+            "nombre": "yude",
+            "telefono": "198476",
+            "correo": "yudemagali"
+        }
+    ],
+    "trabajo": [
+        {
+            "nombre": "sandy",
+            "telefono": "123456",
+            "correo": "sandysalvaje"
+        }
+    ]
+}
